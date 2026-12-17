@@ -1,0 +1,36 @@
+# Compiled binaries and shared libraries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Output directory for extensionless Linux/macOS binaries
+bin/
+dist/
+
+# Test binaries, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+coverage.html
+coverage.txt
+coverage.xml
+*.coverprofile
+profile.cov
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Environment variables
+.env
+
+# Dependency directories (uncomment if you don't want to commit vendored dependencies)
+# vendor/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
