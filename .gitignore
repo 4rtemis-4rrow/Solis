@@ -8,6 +8,7 @@
 # Output directory for extensionless Linux/macOS binaries
 bin/
 dist/
+solis
 
 # Test binaries, built with `go test -c`
 *.test
@@ -34,3 +35,6 @@ go.work.sum
 .vscode/
 .idea/
 .DS_Store
+
+# root filesystems
+*-rootfs/
